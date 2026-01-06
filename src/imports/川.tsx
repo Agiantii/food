@@ -1,8 +1,8 @@
-import imgImage9 from "figma:asset/2defe8063ec0bbd226dae2fdc6c106b02d9dbecb.png";
-import imgImage10 from "figma:asset/c0a6632df21d40091cb0bda36f0dd1a9cd334cdd.png";
-import imgImage11 from "figma:asset/f4e6560bd4ab48827f39ee39bfa04a4784c54fcb.png";
-import imgImage12 from "figma:asset/41651e6a233993c6e4487469253a73d629b36ed1.png";
-import imgImage13 from "figma:asset/1e38cb014e7f8a5ae66b09b7894208999f97b127.png";
+import imgImage9 from "@/assets/2defe8063ec0bbd226dae2fdc6c106b02d9dbecb.png";
+import imgImage10 from "@/assets/c0a6632df21d40091cb0bda36f0dd1a9cd334cdd.png";
+import imgImage11 from "@/assets/f4e6560bd4ab48827f39ee39bfa04a4784c54fcb.png";
+import imgImage12 from "@/assets/41651e6a233993c6e4487469253a73d629b36ed1.png";
+import imgImage13 from "@/assets/1e38cb014e7f8a5ae66b09b7894208999f97b127.png";
 
 function Frame1() {
   return (

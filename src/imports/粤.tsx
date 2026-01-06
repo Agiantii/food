@@ -1,8 +1,8 @@
-import imgImage9 from "figma:asset/2defe8063ec0bbd226dae2fdc6c106b02d9dbecb.png";
-import imgImage13 from "figma:asset/04d9e5913fee9fab310a7f206522a8d339989bba.png";
-import imgImage15 from "figma:asset/ad778017e7a969d1eaa4e7cc04db2136186cffe4.png";
-import imgImage16 from "figma:asset/36e1442ca12b19e5277cc3911a8b9a5e0507978d.png";
-import imgImage17 from "figma:asset/e55b710e2d18e4f9a4fb375d975fe0db54dbdda1.png";
+import imgImage9 from "@/assets/2defe8063ec0bbd226dae2fdc6c106b02d9dbecb.png";
+import imgImage13 from "@/assets/04d9e5913fee9fab310a7f206522a8d339989bba.png";
+import imgImage15 from "@/assets/ad778017e7a969d1eaa4e7cc04db2136186cffe4.png";
+import imgImage16 from "@/assets/36e1442ca12b19e5277cc3911a8b9a5e0507978d.png";
+import imgImage17 from "@/assets/e55b710e2d18e4f9a4fb375d975fe0db54dbdda1.png";
 import { imgImage12, imgImage14 } from "./svg-9q04i";
 
 function Frame1() {

@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
 import { motion } from 'motion/react';
-import imgImage9 from "figma:asset/2defe8063ec0bbd226dae2fdc6c106b02d9dbecb.png";
+import imgImage9 from "@/assets/2defe8063ec0bbd226dae2fdc6c106b02d9dbecb.png";
 
 interface NavigationProps {
   currentPage: string;
