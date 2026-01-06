@@ -5,6 +5,7 @@ import { Footer } from './components/Footer';
 import { ChuanPage } from './pages/ChuanPage';
 import { LuPage } from './pages/LuPage';
 import { YuePage } from './pages/YuePage';
+import { HuaiyangPage } from './pages/HuaiyangPage';
 import imgImage5 from "@/assets/99c9f84ee8078c846202ac58c8a6d1f78e6f7ec4.png";
 import imgImage10 from "@/assets/f4e6560bd4ab48827f39ee39bfa04a4784c54fcb.png";
 import imgImage11 from "@/assets/41651e6a233993c6e4487469253a73d629b36ed1.png";
@@ -424,6 +425,10 @@ export default function App() {
   
   if (currentPage === 'yue') {
     return <YuePage onNavigate={handleNavigate} />;
+  }
+  
+  if (currentPage === 'huaiyang') {
+    return <HuaiyangPage onNavigate={handleNavigate} />;
   }
 
   return <HomePage onNavigate={handleNavigate} />;
