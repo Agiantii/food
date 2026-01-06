@@ -21,7 +21,7 @@ import { imgImage13, imgImage20 } from "./svg-z62tu";
 function Frame2() {
   return (
     <div className="content-stretch flex flex-col gap-[75px] h-[522px] items-center leading-[0] not-italic relative shrink-0 text-black w-[475px]">
-      <div className="flex flex-col font-['STXingkai:Regular',sans-serif] justify-center relative shrink-0 text-[96px] text-center w-full">
+      <div className="flex flex-col font-stxingkai justify-center relative shrink-0 text-[96px] text-center w-full">
         <p className="leading-[normal]">食为天</p>
       </div>
       <div className="flex flex-col font-['KaiTi:Regular',sans-serif] justify-center relative shrink-0 text-[46.79px] w-full">
@@ -96,7 +96,7 @@ function Nav1() {
 function SliceText() {
   return (
     <div className="absolute content-stretch flex flex-col gap-[27px] items-center left-[159px] top-[1200px] w-[1591px]" data-name="slice-text">
-      <div className="flex flex-col font-['STXingkai:Regular',sans-serif] h-[132px] justify-center leading-[0] not-italic relative shrink-0 text-[100px] text-center text-white w-full">
+      <div className="flex flex-col font-stxingkai h-[132px] justify-center leading-[0] not-italic relative shrink-0 text-[100px] text-center text-white w-full">
         <p className="leading-[normal]">{` 川`}</p>
       </div>
       <div className="flex h-[4px] items-center justify-center relative shrink-0 w-[549px]" style={{ "--transform-inner-width": "0", "--transform-inner-height": "0" } as React.CSSProperties}>
@@ -166,7 +166,7 @@ function ChuamMainCards() {
 function SliceText1() {
   return (
     <div className="absolute content-stretch flex flex-col gap-[27px] items-center left-[177px] top-[3946px] w-[1591px]" data-name="slice-text">
-      <div className="flex flex-col font-['STXingkai:Regular',sans-serif] h-[132px] justify-center leading-[0] not-italic relative shrink-0 text-[100px] text-center text-white w-full">
+      <div className="flex flex-col font-stxingkai h-[132px] justify-center leading-[0] not-italic relative shrink-0 text-[100px] text-center text-white w-full">
         <p className="leading-[normal]">鲁</p>
       </div>
       <div className="flex h-[4px] items-center justify-center relative shrink-0 w-[549px]" style={{ "--transform-inner-width": "0", "--transform-inner-height": "0" } as React.CSSProperties}>
@@ -238,7 +238,7 @@ function Group6() {
 function SliceText2() {
   return (
     <div className="absolute content-stretch flex flex-col gap-[27px] items-center left-[177px] top-[7018px] w-[1591px]" data-name="slice-text">
-      <div className="flex flex-col font-['STXingkai:Regular',sans-serif] h-[132px] justify-center leading-[0] not-italic relative shrink-0 text-[100px] text-center text-white w-full">
+      <div className="flex flex-col font-stxingkai h-[132px] justify-center leading-[0] not-italic relative shrink-0 text-[100px] text-center text-white w-full">
         <p className="leading-[normal]">{` 粤`}</p>
       </div>
       <div className="flex h-[4px] items-center justify-center relative shrink-0 w-[549px]" style={{ "--transform-inner-width": "0", "--transform-inner-height": "0" } as React.CSSProperties}>
@@ -383,7 +383,7 @@ function Group4() {
 function SliceText3() {
   return (
     <div className="absolute content-stretch flex flex-col gap-[27px] items-center left-[182px] top-[9980px] w-[1591px]" data-name="slice-text">
-      <div className="flex flex-col font-['STXingkai:Regular',sans-serif] h-[132px] justify-center leading-[0] not-italic relative shrink-0 text-[100px] text-center text-white w-full">
+      <div className="flex flex-col font-stxingkai h-[132px] justify-center leading-[0] not-italic relative shrink-0 text-[100px] text-center text-white w-full">
         <p className="leading-[normal]">{` 淮扬`}</p>
       </div>
       <div className="flex h-[4px] items-center justify-center relative shrink-0 w-[549px]" style={{ "--transform-inner-width": "0", "--transform-inner-height": "0" } as React.CSSProperties}>
@@ -433,7 +433,7 @@ function Group2() {
           </svg>
         </div>
       </div>
-      <div className="absolute flex flex-col font-['STXingkai:Regular',sans-serif] justify-center leading-[0] left-[972.5px] not-italic text-[60.936px] text-black text-center text-nowrap top-[11348px] translate-x-[-50%] translate-y-[-50%]">
+      <div className="absolute flex flex-col font-stxingkai justify-center leading-[0] left-[972.5px] not-italic text-[60.936px] text-black text-center text-nowrap top-[11348px] translate-x-[-50%] translate-y-[-50%]">
         <p className="leading-[normal]">调味清淡味，强调本味，重视调汤，风味清鲜</p>
       </div>
     </div>

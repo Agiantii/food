@@ -43,7 +43,7 @@ function HeroSection() {
         >
           <div className="flex flex-col gap-8 h-auto md:h-[522px] items-center w-full">
             <motion.div
-              className="flex flex-col font-['STXingkai:Regular',sans-serif] justify-center text-[24px] sm:text-[36px] md:text-[48px] lg:text-[96px] text-center text-black w-full"
+              className="flex flex-col font-stxingkai justify-center text-[24px] sm:text-[36px] md:text-[48px] lg:text-[96px] text-center text-black w-full"
               initial={{ scale: 0.8, opacity: 0 }}
               animate={{ scale: 1, opacity: 1 }}
               transition={{ duration: 0.6, delay: 1 }}
@@ -85,7 +85,7 @@ function SectionTitle({ title, delay = 0 }: { title: string; delay?: number }) {
       transition={{ duration: 0.8, delay }}
     >
       <motion.div
-        className="flex flex-col font-['STXingkai:Regular',sans-serif] justify-center text-[32px] sm:text-[48px] md:text-[64px] lg:text-[100px] text-center text-white w-full"
+        className="flex flex-col font-stxingkai justify-center text-[32px] sm:text-[48px] md:text-[64px] lg:text-[100px] text-center text-white w-full"
         initial={{ scale: 0.8 }}
         whileInView={{ scale: 1 }}
         viewport={{ once: true }}
@@ -366,7 +366,7 @@ function HuaiyangSection() {
         transition={{ duration: 0.8, delay: 0.5 }}
       >
         <div className="h-[1px] w-[1311.5px] bg-white mb-8" />
-        <div className="flex flex-col font-['STXingkai:Regular',sans-serif] justify-center text-[60.936px] text-black text-center">
+        <div className="flex flex-col font-stxingkai justify-center text-[60.936px] text-black text-center">
           <p className="leading-[normal]">调味清淡味，强调本味，重视调汤，风味清鲜</p>
         </div>
       </motion.div>

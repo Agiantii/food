@@ -119,7 +119,7 @@ export function ChuanPage({ onNavigate }: ChuanPageProps) {
           transition={{ duration: 0.8 }}
         >
           <div className="h-[1px] sm:h-[2px] w-full max-w-[300px] sm:max-w-[500px] md:max-w-[800px] bg-[#ed5126]" />
-          <div className="font-['STXingkai:Regular',sans-serif] text-[16px] sm:text-[24px] md:text-[36px] lg:text-[56px] text-black text-center max-w-full md:max-w-[800px] lg:max-w-[1400px]">
+          <div className="font-stxingkai text-[16px] sm:text-[24px] md:text-[36px] lg:text-[56px] text-black text-center max-w-full md:max-w-[800px] lg:max-w-[1400px]">
             <p className="leading-[1.5]">
               川菜取材广泛，调味多变，菜式多样，口味清鲜醇浓并重,
               <br className="hidden sm:block" />

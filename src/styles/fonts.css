@@ -1,0 +1,28 @@
+/* Import Google Fonts or other font sources */
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&display=swap');
+
+/* Define custom fonts */
+@font-face {
+  font-family: 'STXingkai';
+  font-style: normal;
+  font-weight: 400;
+  src: local('STXingkai'), local('STXingkai-Regular'),
+       url('https://fonts.gstatic.cnpmjs.org/STXingkai/v16/HYGoQ-_02yEyuu3doz5Bk0xYyTbsYJt6Ei-3.ttf') format('truetype');
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Tensentype_FanXiaoGeKaiShuF';
+  font-style: normal;
+  font-weight: 400;
+  src: local('Tensentype_FanXiaoGeKaiShuF'), local('Tensentype-FanXiaoGeKaiShuF-Regular'),
+       url('https://fonts.gstatic.cnpmjs.org/Tensentype_FanXiaoGeKaiShuF/v4/lWv3KmujX8KUH7mJZy7BL1xJlJ4Cf7wA4w.ttf') format('truetype');
+  font-display: swap;
+}
+
+/* Define font families for use in Tailwind CSS */
+@theme {
+  --font-stxingkai: 'STXingkai', 'Noto Serif SC', serif;
+  --font-tensentype: 'Tensentype_FanXiaoGeKaiShuF', 'Noto Sans SC', sans-serif;
+}

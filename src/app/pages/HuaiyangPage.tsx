@@ -22,7 +22,7 @@ function SectionTitle({ title, delay = 0 }: { title: string; delay?: number }) {
       transition={{ duration: 0.8, delay }}
     >
       <motion.div
-        className="flex flex-col font-['STXingkai:Regular',sans-serif] justify-center text-[32px] sm:text-[48px] md:text-[64px] lg:text-[100px] text-center text-white w-full"
+        className="flex flex-col font-stxingkai justify-center text-[32px] sm:text-[48px] md:text-[64px] lg:text-[100px] text-center text-white w-full"
         initial={{ scale: 0.8 }}
         whileInView={{ scale: 1 }}
         viewport={{ once: true }}
@@ -69,7 +69,7 @@ export function HuaiyangPage({ onNavigate }: HuaiyangPageProps) {
           transition={{ duration: 0.8 }}
         >
           <motion.div
-            className="font-['STXingkai:Regular',sans-serif] text-[24px] sm:text-[36px] md:text-[48px] lg:text-[96px] text-black text-center mb-8"
+            className="font-stxingkai text-[24px] sm:text-[36px] md:text-[48px] lg:text-[96px] text-black text-center mb-8"
             initial={{ y: -30, opacity: 0 }}
             animate={{ y: 0, opacity: 1 }}
             transition={{ duration: 0.6, delay: 0.3 }}
@@ -78,7 +78,7 @@ export function HuaiyangPage({ onNavigate }: HuaiyangPageProps) {
           </motion.div>
 
           <motion.div
-            className="font-['STXingkai:Regular',sans-serif] text-[16px] sm:text-[20px] md:text-[28px] lg:text-[40px] text-black text-center max-w-[800px] lg:max-w-[1200px]"
+            className="font-stxingkai text-[16px] sm:text-[20px] md:text-[28px] lg:text-[40px] text-black text-center max-w-[800px] lg:max-w-[1200px]"
             initial={{ y: -20, opacity: 0 }}
             animate={{ y: 0, opacity: 1 }}
             transition={{ duration: 0.6, delay: 0.5 }}
@@ -131,7 +131,7 @@ export function HuaiyangPage({ onNavigate }: HuaiyangPageProps) {
             transition={{ duration: 0.8, delay: 0.5 }}
           >
             <div className="h-[1px] w-[1311.5px] bg-white mb-8" />
-            <div className="flex flex-col font-['STXingkai:Regular',sans-serif] justify-center text-[60.936px] text-black text-center">
+            <div className="flex flex-col font-stxingkai justify-center text-[60.936px] text-black text-center">
               <p className="leading-[normal]">调味清淡味，强调本味，重视调汤，风味清鲜</p>
             </div>
           </motion.div>
@@ -146,7 +146,7 @@ export function HuaiyangPage({ onNavigate }: HuaiyangPageProps) {
           transition={{ duration: 0.8 }}
         >
           <div className="h-[1px] w-[800px] bg-white" />
-          <div className="font-['STXingkai:Regular',sans-serif] text-[16px] sm:text-[20px] md:text-[28px] lg:text-[40px] text-black text-center max-w-[800px] lg:max-w-[1200px]">
+          <div className="font-stxingkai text-[16px] sm:text-[20px] md:text-[28px] lg:text-[40px] text-black text-center max-w-[800px] lg:max-w-[1200px]">
             <p className="leading-[1.5]">
               淮扬菜以本味本色为特色，菜品风格雅丽，形质均美。选料严谨，制作精细，注重刀工，调味清淡，
               <br />

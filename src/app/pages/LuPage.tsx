@@ -54,14 +54,14 @@ export function LuPage({ onNavigate }: LuPageProps) {
               animate={{ scale: 1, rotate: 0 }}
               transition={{ duration: 1, delay: 0.5, type: "spring" }}
             >
-              <div className="font-['STXingkai:Regular',sans-serif] text-[40px] sm:text-[80px] md:text-[150px] lg:text-[318.083px] text-black text-center opacity-80">
+              <div className="font-stxingkai text-[40px] sm:text-[80px] md:text-[150px] lg:text-[318.083px] text-black text-center opacity-80">
                 <p className="leading-[normal]">鲁</p>
               </div>
             </motion.div>
           </div>
 
           <motion.div
-            className="font-['STXingkai:Regular',sans-serif] text-[16px] sm:text-[24px] md:text-[32px] lg:text-[40px] text-white text-center mt-8 sm:mt-[53px] max-w-full md:max-w-[1000px] lg:max-w-[1508px]"
+            className="font-stxingkai text-[16px] sm:text-[24px] md:text-[32px] lg:text-[40px] text-white text-center mt-8 sm:mt-[53px] max-w-full md:max-w-[1000px] lg:max-w-[1508px]"
             initial={{ y: 30, opacity: 0 }}
             animate={{ y: 0, opacity: 1 }}
             transition={{ duration: 0.6, delay: 0.8 }}
@@ -126,7 +126,7 @@ export function LuPage({ onNavigate }: LuPageProps) {
           transition={{ duration: 0.8 }}
         >
           <div className="h-[1px] sm:h-[2px] w-full max-w-[200px] sm:max-w-[400px] md:max-w-[600px] lg:max-w-[800px] bg-white" />
-          <div className="font-['STXingkai:Regular',sans-serif] text-[16px] sm:text-[24px] md:text-[36px] lg:text-[56px] text-black text-center max-w-full md:max-w-[800px] lg:max-w-[1400px]">
+          <div className="font-stxingkai text-[16px] sm:text-[24px] md:text-[36px] lg:text-[56px] text-black text-center max-w-full md:max-w-[800px] lg:max-w-[1400px]">
             <p className="leading-[1.5]">
               鲁菜历史悠久，是中国四大菜系之首，
               <br className="hidden sm:block" />

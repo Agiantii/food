@@ -117,7 +117,7 @@ export function YuePage({ onNavigate }: YuePageProps) {
           transition={{ duration: 0.8 }}
         >
           <motion.div
-            className="font-['STXingkai:Regular',sans-serif] text-[16px] sm:text-[24px] md:text-[36px] lg:text-[48px] text-black text-center mb-8 sm:mb-[79px] max-w-full md:max-w-[800px] lg:max-w-[1210px]"
+            className="font-stxingkai text-[16px] sm:text-[24px] md:text-[36px] lg:text-[48px] text-black text-center mb-8 sm:mb-[79px] max-w-full md:max-w-[800px] lg:max-w-[1210px]"
             initial={{ y: -30, opacity: 0 }}
             animate={{ y: 0, opacity: 1 }}
             transition={{ duration: 0.6, delay: 0.3 }}
@@ -163,7 +163,7 @@ export function YuePage({ onNavigate }: YuePageProps) {
           transition={{ duration: 0.8 }}
         >
           <div className="h-[1px] sm:h-[2px] w-full max-w-[200px] sm:max-w-[400px] md:max-w-[600px] lg:max-w-[800px] bg-white" />
-          <div className="font-['STXingkai:Regular',sans-serif] text-[16px] sm:text-[24px] md:text-[36px] lg:text-[56px] text-black text-center max-w-full md:max-w-[800px] lg:max-w-[1400px]">
+          <div className="font-stxingkai text-[16px] sm:text-[24px] md:text-[36px] lg:text-[56px] text-black text-center max-w-full md:max-w-[800px] lg:max-w-[1400px]">
             <p className="leading-[1.5]">
               粤菜用料广博奇杂，配料多而巧，装饰美而艳，
               <br className="hidden sm:block" />
