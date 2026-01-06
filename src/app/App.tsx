@@ -27,22 +27,22 @@ import { imgImage13, imgImage20 } from "../imports/svg-z62tu";
 // Hero Section
 function HeroSection() {
   return (
-    <div className="relative h-[1200px] flex items-center justify-center overflow-hidden">
+    <div className="relative h-[600px] sm:h-[700px] md:h-[800px] lg:h-[1200px] flex items-center justify-center overflow-hidden">
       <motion.div
-        className="absolute left-[66px] top-[202px] flex gap-[99px] items-center"
+        className="container mx-auto px-4 flex flex-col md:flex-row gap-8 items-center justify-between h-full"
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ duration: 1, delay: 0.5 }}
       >
         <motion.div
-          className="p-[10px]"
+          className="p-2 w-full md:w-auto"
           initial={{ x: -100, opacity: 0 }}
           animate={{ x: 0, opacity: 1 }}
           transition={{ duration: 0.8, delay: 0.7 }}
         >
-          <div className="flex flex-col gap-[75px] h-[522px] items-center w-[475px]">
+          <div className="flex flex-col gap-8 h-auto md:h-[522px] items-center w-full">
             <motion.div
-              className="flex flex-col font-['STXingkai:Regular',sans-serif] justify-center text-[96px] text-center text-black w-full"
+              className="flex flex-col font-['STXingkai:Regular',sans-serif] justify-center text-[24px] sm:text-[36px] md:text-[48px] lg:text-[96px] text-center text-black w-full"
               initial={{ scale: 0.8, opacity: 0 }}
               animate={{ scale: 1, opacity: 1 }}
               transition={{ duration: 0.6, delay: 1 }}
@@ -50,7 +50,7 @@ function HeroSection() {
               <p className="leading-[normal]">食为天</p>
             </motion.div>
             <motion.div
-              className="flex flex-col font-['KaiTi:Regular',sans-serif] justify-center text-[46.79px] w-full text-black"
+              className="flex flex-col font-['KaiTi:Regular',sans-serif] justify-center text-[16px] sm:text-[24px] md:text-[32px] lg:text-[46.79px] w-full text-black text-center"
               initial={{ y: 20, opacity: 0 }}
               animate={{ y: 0, opacity: 1 }}
               transition={{ duration: 0.6, delay: 1.2 }}
@@ -60,13 +60,13 @@ function HeroSection() {
           </div>
         </motion.div>
         <motion.div
-          className="h-[798px] w-[1154px] rounded-[40px] overflow-hidden relative"
+          className="h-[250px] sm:h-[350px] md:h-[450px] lg:h-[798px] w-full max-w-[300px] sm:max-w-[500px] md:max-w-[600px] lg:max-w-[1154px] rounded-[20px] sm:rounded-[30px] md:rounded-[40px] overflow-hidden relative"
           initial={{ x: 100, opacity: 0, scale: 0.9 }}
           animate={{ x: 0, opacity: 1, scale: 1 }}
           transition={{ duration: 0.8, delay: 0.9 }}
           whileHover={{ scale: 1.02 }}
         >
-          <img alt="Hero Image" className="absolute h-[110.17%] left-[-14.24%] max-w-none top-[0.02%] w-[114.24%]" src={imgImage5} />
+          <img alt="Hero Image" className="size-full object-cover" src={imgImage5} />
         </motion.div>
       </motion.div>
     </div>
@@ -77,14 +77,14 @@ function HeroSection() {
 function SectionTitle({ title, delay = 0 }: { title: string; delay?: number }) {
   return (
     <motion.div
-      className="flex flex-col gap-[27px] items-center w-full"
+      className="flex flex-col gap-6 items-center w-full px-4"
       initial={{ opacity: 0, y: 50 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: "-100px" }}
       transition={{ duration: 0.8, delay }}
     >
       <motion.div
-        className="flex flex-col font-['STXingkai:Regular',sans-serif] h-[132px] justify-center text-[100px] text-center text-white w-full"
+        className="flex flex-col font-['STXingkai:Regular',sans-serif] justify-center text-[32px] sm:text-[48px] md:text-[64px] lg:text-[100px] text-center text-white w-full"
         initial={{ scale: 0.8 }}
         whileInView={{ scale: 1 }}
         viewport={{ once: true }}
@@ -93,14 +93,14 @@ function SectionTitle({ title, delay = 0 }: { title: string; delay?: number }) {
         <p className="leading-[normal]">{title}</p>
       </motion.div>
       <motion.div
-        className="flex h-[4px] items-center justify-center w-[549px]"
+        className="flex h-[2px] sm:h-[3px] md:h-[4px] items-center justify-center w-full max-w-[300px] sm:max-w-[400px] md:max-w-[500px] lg:max-w-[549px]"
         initial={{ scaleX: 0 }}
         whileInView={{ scaleX: 1 }}
         viewport={{ once: true }}
         transition={{ duration: 0.8, delay: delay + 0.4 }}
       >
         <div className="rotate-[0.417deg]">
-          <svg className="block size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 549.015 8" width="549.015" height="8">
+          <svg className="block size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 549.015 8" width="100%" height="8">
             <path d="M0 4H549.015" stroke="#ED5126" strokeWidth="8" />
           </svg>
         </div>
@@ -118,22 +118,22 @@ function SichuanSection({ onNavigate }: { onNavigate: (page: string) => void }) 
   ];
 
   return (
-    <div className="relative py-[100px]">
-      <div className="flex justify-center mb-[100px]">
+    <div className="relative py-8 sm:py-12 md:py-16 lg:py-[100px]">
+      <div className="flex justify-center mb-8 sm:mb-12 md:mb-[100px]">
         <SectionTitle title="川" />
       </div>
-      <div className="flex flex-col gap-[171px] items-start mx-auto w-[1728px]">
+      <div className="flex flex-col gap-8 sm:gap-12 md:gap-[100px] lg:gap-[171px] items-center w-full px-4 max-w-[90%] mx-auto">
         {dishes.map((dish, index) => (
           <motion.div
             key={dish.name}
-            className={`flex gap-[464px] items-center w-full ${dish.side === 'right' ? 'flex-row-reverse' : ''}`}
+            className={`flex flex-col md:flex-row gap-6 sm:gap-8 md:gap-[40px] lg:gap-[80px] xl:gap-[464px] items-center w-full ${dish.side === 'right' ? 'md:flex-row-reverse' : ''}`}
             initial={{ opacity: 0, x: dish.side === 'left' ? -100 : 100 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.8, delay: index * 0.2 }}
           >
             <motion.div
-              className="flex flex-col font-['Tensentype_FanXiaoGeKaiShuF:Regular',sans-serif] justify-center text-[#ed5126] text-[114.968px] text-center cursor-pointer"
+              className="flex flex-col font-['Tensentype_FanXiaoGeKaiShuF:Regular',sans-serif] justify-center text-[#ed5126] text-[20px] sm:text-[30px] md:text-[40px] lg:text-[114.968px] text-center cursor-pointer"
               whileHover={{ scale: 1.1, rotate: 2 }}
               transition={{ duration: 0.3 }}
               onClick={() => onNavigate('chuan')}
@@ -141,12 +141,12 @@ function SichuanSection({ onNavigate }: { onNavigate: (page: string) => void }) 
               <p className="leading-[normal]">{dish.name}</p>
             </motion.div>
             <motion.div
-              className={`${index === 1 ? 'h-[563px] w-[813px] rounded-[160.946px]' : 'h-[629px] w-[908px] rounded-[179.283px]'} overflow-hidden relative cursor-pointer`}
+              className={`${index === 1 ? 'h-[200px] sm:h-[300px] md:h-[400px] lg:h-[563px] w-[250px] sm:w-[350px] md:w-[500px] lg:w-[813px] rounded-[20px] sm:rounded-[40px] md:rounded-[80px] lg:rounded-[160.946px]' : 'h-[250px] sm:h-[350px] md:h-[500px] lg:h-[629px] w-[300px] sm:w-[400px] md:w-[600px] lg:w-[908px] rounded-[20px] sm:rounded-[40px] md:rounded-[80px] lg:rounded-[179.283px]'} overflow-hidden relative cursor-pointer`}
               whileHover={{ scale: 1.05, rotate: index % 2 === 0 ? 2 : -2 }}
               transition={{ duration: 0.4 }}
               onClick={() => onNavigate('chuan')}
             >
-              <img alt={dish.name} className="absolute inset-0 max-w-none object-cover size-full" src={dish.image} />
+              <img alt={dish.name} className="size-full object-cover" src={dish.image} />
             </motion.div>
           </motion.div>
         ))}
@@ -227,7 +227,7 @@ function CantoneseCard({
 }) {
   return (
     <motion.div
-      className="flex flex-col gap-[20.111px] items-center w-[960px] cursor-pointer"
+      className="flex flex-col gap-4 sm:gap-5 md:gap-[20.111px] items-center w-full max-w-[300px] sm:max-w-[500px] md:max-w-[700px] lg:max-w-[960px] cursor-pointer"
       initial={{ opacity: 0, y: 100 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: "-100px" }}
@@ -235,13 +235,13 @@ function CantoneseCard({
       onClick={() => onNavigate('yue')}
     >
       <motion.div
-        className="relative overflow-hidden"
+        className="relative overflow-hidden w-full"
         whileHover={{ scale: 1.05 }}
         transition={{ duration: 0.4 }}
       >
         <div className={`${isFlipped ? 'rotate-180 scale-y-[-100%]' : ''}`}>
           <div 
-            className="h-[524.07px] w-[739.863px] mask-alpha mask-intersect mask-no-clip mask-no-repeat rounded-[40px] overflow-hidden shadow-xl"
+            className="h-[200px] sm:h-[300px] md:h-[400px] lg:h-[524.07px] w-full max-w-[250px] sm:max-w-[400px] md:max-w-[600px] lg:max-w-[739.863px] mask-alpha mask-intersect mask-no-clip mask-no-repeat rounded-[20px] sm:rounded-[30px] md:rounded-[40px] overflow-hidden shadow-xl"
             style={{ 
               maskImage: `url('${isFlipped ? imgImage20 : imgImage13}')`,
               maskSize: '740.608px 436.739px',
@@ -253,7 +253,7 @@ function CantoneseCard({
         </div>
       </motion.div>
       <motion.div
-        className="flex flex-col font-['Tensentype_FanXiaoGeKaiShuF:Regular',sans-serif] justify-center text-[#ed5126] text-[52.303px] text-center"
+        className="flex flex-col font-['Tensentype_FanXiaoGeKaiShuF:Regular',sans-serif] justify-center text-[#ed5126] text-[16px] sm:text-[24px] md:text-[36px] lg:text-[52.303px] text-center"
         initial={{ opacity: 0 }}
         whileInView={{ opacity: 1 }}
         viewport={{ once: true }}
@@ -261,9 +261,9 @@ function CantoneseCard({
       >
         <p className="leading-[normal]">{title}</p>
       </motion.div>
-      <div className="h-0 w-[297.64px] border-t-[4px] border-white" />
+      <div className="h-0 w-[100px] sm:w-[150px] md:w-[200px] lg:w-[297.64px] border-t-[2px] sm:border-t-[3px] md:border-t-[4px] border-white" />
       <motion.div
-        className="flex flex-col font-['Tensentype_FanXiaoGeKaiShuF:Regular',sans-serif] justify-center text-[37.313px] text-black text-center w-[808px]"
+        className="flex flex-col font-['Tensentype_FanXiaoGeKaiShuF:Regular',sans-serif] justify-center text-[14px] sm:text-[20px] md:text-[28px] lg:text-[37.313px] text-black text-center w-full max-w-[200px] sm:max-w-[400px] md:max-w-[600px] lg:max-w-[808px]"
         initial={{ opacity: 0 }}
         whileInView={{ opacity: 1 }}
         viewport={{ once: true }}
@@ -299,13 +299,13 @@ function CantoneseSection({ onNavigate }: { onNavigate: (page: string) => void }
   ];
 
   return (
-    <div className="relative py-[100px] min-h-[2500px]">
-      <div className="flex justify-center mb-[100px]">
+    <div className="relative py-8 sm:py-12 md:py-16 lg:py-[100px]">
+      <div className="flex justify-center mb-8 sm:mb-12 md:mb-[100px]">
         <SectionTitle title="粤" />
       </div>
-      <div className="flex flex-col gap-[200px] items-center">
+      <div className="flex flex-col gap-8 sm:gap-12 md:gap-[100px] lg:gap-[200px] items-center px-4">
         {dishes.map((dish, index) => (
-          <div key={dish.title} className={index % 2 === 0 ? 'ml-[884px]' : 'mr-[884px]'}>
+          <div key={dish.title} className="w-full flex justify-center">
             <CantoneseCard {...dish} delay={index * 0.2} onNavigate={onNavigate} />
           </div>
         ))}
@@ -384,11 +384,11 @@ function HomePage({ onNavigate }: { onNavigate: (page: string) => void }) {
 
   return (
     <motion.div 
-      className="bg-[#ffa97e] min-h-screen w-[1920px] mx-auto overflow-hidden"
+      className="bg-[#ffa97e] min-h-screen w-full overflow-hidden"
       style={{ backgroundColor }}
     >
       <Navigation currentPage="home" onNavigate={onNavigate} />
-      <div className="pt-[170px]">
+      <div className="pt-[64px] sm:pt-[170px]">
         <HeroSection />
         <SichuanSection onNavigate={onNavigate} />
         <ShandongSection onNavigate={onNavigate} />
